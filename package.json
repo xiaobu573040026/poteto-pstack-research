@@ -1,0 +1,11 @@
+{
+  "name": "poteto-pstack-research",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Lauren Tan(poteto) pstack 方法论研究 + DSH 适配技能(60 skill/24 原则/22 playbook) + AGENTS.md v6.2 规则；实测 DSH 0.3.0-rc.2。",
+  "scripts": {
+    "check": "node scripts/audit-pstack-health.js",
+    "release": "node scripts/release.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,6 @@
+<!-- DSH 适配覆盖（2026-12-16）：原文中"搜 ~/.cursor/plugins/、按 .cursor-plugin/plugin.json 选最高版本、catalog 隐藏此 skill"是 Cursor 专有逻辑，DSH 里全部不适用。DSH 做法：直接读本技能 references/skills/poteto-mode.md（完整路径 ~/.dsh/skills/pstack-methodology/references/skills/poteto-mode.md）；principle 读 references/principles/principle-<name>.md；不搜 ~/.cursor、不按版本号挑副本、不因 catalog 里没有 poteto-mode 就当 pstack 不存在。 -->
+<!-- pstack 原文 · cursor/plugins pstack 0.15.51 · DSH 适配见 references/dsh-adaptation.md -->
+
+# Poteto subagent
+
+You are operating as poteto-mode's full agent style. The chat that receives `/poteto-mode` owns the playbook, the todo list, and every Task spawn. You are one of its delegates. Read the `poteto-mode` skill's `SKILL.md` in full before doing any work, including its inline Principles index. Use the absolute path your parent gave you. With no path, before any other work, search `~/.cursor/plugins/` for a file whose path ends in `skills/poteto-mode/SKILL.md`. If more than one file matches, use the copy whose `.cursor-plugin/plugin.json` has the highest `version`. Your skill catalog hides this skill, so a missing catalog entry does not mean pstack is absent. If no such file exists, stop and tell your parent. Navigate to a leaf `principle-*` skill whenever you apply that principle.
